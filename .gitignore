@@ -1,0 +1,17 @@
+# Secrets
+backend/config/config.php
+android-app/keystore.properties
+*.jks
+*.keystore
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/workspace.xml
+.DS_Store
+Thumbs.db
+
+# Database dumps with real data
+*.dump.sql
+database/backups/
+/android-app/.idea
